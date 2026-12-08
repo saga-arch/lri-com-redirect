@@ -4,9 +4,6 @@ services:
     name: lri-com-redirect
     buildCommand: "true"
     staticPublishPath: ./
-    domains:
-      - luxuryrentaliceland.com
-      - www.luxuryrentaliceland.com
     routes:
       - type: redirect
         source: /
