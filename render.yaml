@@ -9,5 +9,8 @@ services:
       - www.luxuryrentaliceland.com
     routes:
       - type: redirect
+        source: /
+        destination: https://luxuryrentaliceland.is/
+      - type: redirect
         source: /*
-        destination: https://luxuryrentaliceland.is/:splat
+        destination: https://luxuryrentaliceland.is/*
