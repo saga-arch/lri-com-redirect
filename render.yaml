@@ -1,0 +1,13 @@
+services:
+  - type: web
+    runtime: static
+    name: lri-com-redirect
+    buildCommand: "true"
+    staticPublishPath: ./
+    domains:
+      - luxuryrentaliceland.com
+      - www.luxuryrentaliceland.com
+    routes:
+      - type: redirect
+        source: /*
+        destination: https://luxuryrentaliceland.is/:splat
